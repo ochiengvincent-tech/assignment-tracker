@@ -1,4 +1,4 @@
-# Student Assignment Tracker
+# Student Assignment Tracker **Author** Dionne Osbey
 
 A no-cost student project for tracking course assignments. The initial setup is a React/Vite frontend and a Django REST Framework API. Local development uses SQLite; production can use PostgreSQL through `DATABASE_URL`.
 
